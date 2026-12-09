@@ -1,7 +1,12 @@
 @use "../utilities/variables" as *;
 
 // ===== MODAL DE BOOTSTRAP =====
-.ventana {
+.modal-content {
     background-color: $color-secundario;
     border-top: 5px solid $color-acento;
+}
+
+.modal-title {
+    font-family: $fuente-texto;
+    font-size: $texto-base + 4px;
 }

@@ -1,0 +1,33 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// ===== FORMULARIO DE CONTACTO =====
+form {
+    @include columna($espacio-chico);
+    max-width: 600px;
+    padding: $espacio-medio;
+    background-color: $color-blanco;
+
+    label {
+        font-weight: $peso-negrita;
+        color: $color-primario;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: $espacio-chico;
+        border: 1px solid $color-primario;
+        font-family: $fuente-texto;
+        font-size: $texto-base;
+
+        &:focus {
+            outline: 3px solid $color-acento;
+        }
+    }
+
+    .boton {
+        margin-top: $espacio-chico;
+    }
+}

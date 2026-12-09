@@ -1,7 +1,7 @@
 @use "../utilities/variables" as *;
 
 // ===== GALERIA (CAROUSEL DE BOOTSTRAP) =====
-.carrusel {
+.carousel {
     max-width: 800px;
 
     .carousel-indicators button {
@@ -9,12 +9,11 @@
     }
 }
 
-.leyenda {
+.carousel-caption {
     background-color: $color-primario;
     padding: $espacio-chico;
 
     p {
-        margin: 0;
         color: $color-blanco;
     }
 }
