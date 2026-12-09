@@ -2,7 +2,7 @@
 @use "../utilities/mixins" as *;
 
 // ===== ENCABEZADO (NAVBAR DE BOOTSTRAP) =====
-.barra {
+header .navbar {
     padding: 15px $espacio-medio;
     background-color: $color-primario;
 
@@ -11,27 +11,27 @@
     }
 }
 
-.marca-contenedor {
+.navbar-brand {
     display: flex;
     align-items: center;
     gap: 15px;
+
+    span {
+        color: $color-blanco;
+        font-family: $fuente-titulos;
+        font-size: 20px;
+        font-weight: $peso-negrita;
+
+        @include escritorio {
+            font-size: 26px;
+        }
+    }
 }
 
-.logo {
+header img {
     width: 50px;
 
     @include escritorio {
         width: 70px;
-    }
-}
-
-.marca {
-    color: $color-blanco;
-    font-family: $fuente-titulos;
-    font-size: 20px;
-    font-weight: $peso-negrita;
-
-    @include escritorio {
-        font-size: 26px;
     }
 }

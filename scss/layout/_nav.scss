@@ -2,7 +2,7 @@
 @use "../utilities/mixins" as *;
 
 // ===== MENU (NAVBAR DE BOOTSTRAP) =====
-.menu {
+.navbar-nav {
     gap: $espacio-chico;
 
     @include escritorio {
@@ -10,7 +10,7 @@
     }
 }
 
-.barra .menu-link {
+header .nav-link {
     color: $color-blanco;
     font-weight: $peso-negrita;
     border-bottom: 2px solid transparent;
