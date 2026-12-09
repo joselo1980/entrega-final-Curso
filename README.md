@@ -4,7 +4,7 @@ Sitio web estático de 5 páginas del estudio jurídico y notarial Rodó & Asoci
 
 ## Sitio publicado
 
-LINK_DEPLOY
+https://entrega-final-curso.vercel.app/
 
 ## Páginas
 
