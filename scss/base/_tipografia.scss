@@ -1,6 +1,9 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+// ===== GOOGLE FONTS =====
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap");
+
 // ===== BASE COMUN DE TITULOS =====
 %titulo-base {
     margin: 0;
@@ -9,7 +12,7 @@
 }
 
 // ===== TITULOS =====
-.titulo {
+h1 {
     @extend %titulo-base;
     font-family: $fuente-titulos;
     font-size: 34px;
@@ -24,7 +27,7 @@
     }
 }
 
-.titulo-seccion {
+h2 {
     @extend %titulo-base;
     font-family: $fuente-titulos;
     font-size: 26px;
@@ -38,14 +41,14 @@
     }
 }
 
-.subtitulo {
+h3 {
     @extend %titulo-base;
     font-family: $fuente-texto;
     font-size: $texto-base + 4px;
 }
 
 // ===== TEXTOS =====
-.texto {
+p {
     margin: 0;
     font-size: $texto-base;
     font-weight: $peso-normal;

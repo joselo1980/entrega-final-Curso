@@ -21,15 +21,17 @@
     }
 }
 
-// ===== GENERAL =====
-.pagina {
+// ===== ESTILOS GENERALES =====
+body {
     background-color: $color-secundario;
     color: $color-texto;
     font-family: $fuente-texto;
 }
 
-.contenido {
+main {
     @include columna(30px);
+    max-width: 1100px;
+    margin: 0 auto;
     padding: $espacio-medio;
 
     @include tablet {
@@ -41,15 +43,29 @@
     }
 }
 
-.seccion {
+section {
     @include columna(15px);
 }
 
-.lista {
+main ul,
+main ol {
+    margin: 0;
     padding-left: $espacio-medio;
 }
 
-.foto {
+main a {
+    color: $color-primario;
+}
+
+address {
+    font-style: normal;
+}
+
+figure {
+    max-width: 700px;
+}
+
+figure img {
     width: 100%;
     @include aparecer(1s, 0.3s);
 }
